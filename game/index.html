@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHRONO CIRCUIT</title>
+<style>
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0d2314;
+  font-family: monospace;
+}
+#game {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Chrono Circuit Kart Racer. Use Arrow Keys or WASD to steer and accelerate, Space or Shift to drift, P to pause, M to mute."></canvas>
+<p id="status" class="visually-hidden" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
